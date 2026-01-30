@@ -1,0 +1,7 @@
+{
+  "name": "YouthVox AI - Student Feedback & Policy Insight System",
+  "description": "An AI-powered platform for analyzing student feedback across India, providing government authorities with actionable policy insights through sentiment analysis, topic classification, and priority scoring.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
